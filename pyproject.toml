@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fireflyda"
+version = "0.2.0"
+description = "Firefly algorithm plus Gauss-Newton for ensemble data assimilation with nonlinear observation operators"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "Elias D. Nino-Ruiz"}]
+dependencies = ["numpy>=1.24", "pandas>=1.5"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
